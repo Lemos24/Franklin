@@ -1,0 +1,18 @@
+# Arquivos gerados
+*.pdf
+*.docx
+*.pptx
+*.html
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.bak
+*.backup
+*~
+
+# Pastas de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
